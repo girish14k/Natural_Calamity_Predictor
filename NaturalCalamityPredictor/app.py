@@ -31,7 +31,6 @@ def predict():
     features_df = pd.DataFrame([features])
     features_df = features_df.apply(pd.to_numeric, errors='coerce')
     
-    # Assuming you didn't use scaling during training, if you did, apply the same here
     # features_df[numeric_cols] = scaler.transform(features_df[numeric_cols])
 
     # Make predictions using the model
@@ -46,3 +45,4 @@ def predict():
 
 if __name__ == '__main__':
     app.run(debug=True)
+
